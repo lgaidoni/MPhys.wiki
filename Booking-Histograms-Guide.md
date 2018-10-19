@@ -60,6 +60,7 @@ variable = variableCalculator(input1, input2);
 h_variable_PRE->Fill(variable);
 ```
 4. (**OPTIONAL**) Use it to perform selection cuts in the [`_Cut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#cut) function
+
 5. Fill the final version of the histogram in the [`_FillAllData_PostCut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#post-cut-fill) function
 ```C++
 h_variable->Fill(variable);
