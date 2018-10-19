@@ -1,5 +1,7 @@
 # Code functionality for all Analysis.h files
 
+This page describes how the Analysis.h files work, and details the functions called inside [MC_Analysis.C](https://github.com/lgaidoni/MPhys/wiki/MC_Analysis.C)
+
 ## [`_BookHistos()`](#book-histos)
 The `_BookHistos()` function will book all histograms relevant to the analysis type. Make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure these histograms can be used without error. The Histogram booking functions for 1D histograms will take bins, minimum value, and maximum value as inputs to the function. 
 
