@@ -47,4 +47,5 @@ void MC_Analysis::Book_Variable_PRE(int bins, double min, double max) {
 
 These additions should be made to the [[Analysis Type]_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h) file. 
 
-
+1. Add its book function to the [`_BookHistos()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#book-histos) function
+2. Add the variable plotted in the histogram to the [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) function
