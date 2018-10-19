@@ -43,3 +43,21 @@ if (Zee2Jets_InitialCut() == false)  cout << "Rest of the code" << endl;
 ```
 
 At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to cut can be cut.
+
+## [`_FillAllData_PostCut()`](#post-cut-fill)
+The `_FillAllData_PostCut()` function will fill the final version of desired histograms. At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to fill can be filled.
+
+## [`_DrawHistos()`](#draw-histos)
+The `_DrawHistos()` function will draw all the histograms, output them individually to a pdf file, and save them all to a .root file.
+
+Firstly, the function will create a new [TFile](https://root.cern.ch/doc/master/classTFile.html) called Histograms. This will be saved to the ROOTFilePath variable declared below it.
+
+Then it will work out whether to create a new file or recreate an existing one depending on whether one already exists.
+
+Once this is finished, it will then draw/save all the histograms using either the [DrawHistogram](https://github.com/lgaidoni/MPhys/wiki/Generic_Functions.h#draw-histogram) function, or the [DrawHistogram_OldCanvas](https://github.com/lgaidoni/MPhys/wiki/Generic_Functions.h#draw-histogram-old) (if you don't want to generate a new canvas)
+
+Both `DrawHistogram` functions take the following inputs:
+
+`DrawHistogram(histogram, canvas name, histogram name, x axis title, canvas x size, canvas y size, bool for log y axis, output file name)`
+
+At this point the custom histograms created will be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the histograms being drawn can be done so without errors.
