@@ -10,3 +10,4 @@ Then run the AnalysisType_AnalysisStart.C file, where AnalysisType is the analys
 
 Currently, these files are as follows:
 * [Zee2Jets_AnalysisStart.C](https://github.com/lgaidoni/MPhys/wiki/Zee2Jets_AnalysisStart.C)
+* [Zmumu2Jets_AnalysisStart.C](https://github.com/lgaidoni/MPhys/wiki/Zmumu2Jets_AnalysisStart.C)
