@@ -45,7 +45,11 @@ void MC_Analysis::Book_Variable_PRE(int bins, double min, double max) {
 ```
 ## 3. [[Analysis Type]_Analysis.h](#analysis-type)
 
-These additions should be made to the [[Analysis Type]_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h) file. 
+These additions should be made to the [AnalysisType_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h) file. 
 
-1. Add its book function to the [`_BookHistos()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#book-histos) function
-2. Add the variable plotted in the histogram to the [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) function
+1. Add its book function to the [`_BookHistos()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#book-histos) function
+2. Add the variable plotted in the histogram to the [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#generate-variables) function
+3. Fill the PRE version of the histogram in the [`_FillAllData_PreCut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#pre-cut-fill) function
+4. (**OPTIONAL**) Use it to perform selection cuts in the [`_Cut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#cut) function
+5. Fill the final version of the histogram in the [`_FillAllData_PostCut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#post-cut-fill) function
+6. Draw the histogram by adding either the `_DrawHistogram()` or `_DrawHistogram_OldCanvas()` functions to the [`_DrawHistos()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#draw-histos) function, and passing it the histogram where appropriate
