@@ -12,4 +12,4 @@ At this point, it will then load the tree belonging to the entry number specifie
 
 When the actual analysis is performed a check will be made for the AnalysisType, which is passed to the MC_Analysis class in a parameterised constructor when the MC_Analysis class is created.
 
-If one of the analysis types has been set, then first of all, the initial cut function will be run.
+If one of the analysis types has been set, then the following code will execute:
