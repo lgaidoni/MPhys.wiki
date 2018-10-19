@@ -1,1 +1,1 @@
-## Code functionality for [Generic_Functions.h](https://github.com/lgaidoni/MPhys/blob/master/Code/Headers/Generic_Functions.h)
+# Code functionality for [Generic_Functions.h](https://github.com/lgaidoni/MPhys/blob/master/Code/Headers/Generic_Functions.h)
