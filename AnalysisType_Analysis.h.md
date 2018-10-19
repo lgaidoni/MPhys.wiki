@@ -31,7 +31,7 @@ if (Zee2Jets_InitialCut() == false)  cout << "Rest of the code" << endl;
 The `_GenerateVariables()` function will generate any variables that want to be plotted by custom histograms. These variables will most likely be calculated by functions in [Generic_Functions.h](https://github.com/lgaidoni/MPhys/wiki/Generic_Functions.h). Make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to generate can be generated.
 
 ## [_FillAllData_PreCut()](#pre-cut-fill)
-The `_FillAllData_PreCut()` function will fill the PRE version of desired histograms, should a comparison of before and after the cut be needed. At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to fill can be filled.
+The `_FillAllData_PreCut()` function will fill the PRE version of desired histograms, should a comparison of before and after the cut be needed. At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to fill can be filled.
 
 ## [_Cut()](#cut)
 The `_Cut()` function will perform the main cut. This cut should be done on more important data. For example, ensuring ΔR is less than a certain value, or ensuring the paths of the two electrons are not too close to each other.
@@ -44,10 +44,10 @@ For Example:
 if (Zee2Jets_InitialCut() == false)  cout << "Rest of the code" << endl;
 ```
 
-At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to cut can be cut.
+At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to cut can be cut.
 
 ## [_FillAllData_PostCut()](#post-cut-fill)
-The `_FillAllData_PostCut()` function will fill the final version of desired histograms. At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to fill can be filled.
+The `_FillAllData_PostCut()` function will fill the final version of desired histograms. At this point data generated in [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#generate-variables) will most likely be used, so make sure to follow the [Booking Histograms Guide](https://github.com/lgaidoni/MPhys/wiki/Booking-Histograms-Guide) to ensure the data you are trying to fill can be filled.
 
 ## [_DrawHistos()](#draw-histos)
 The `_DrawHistos()` function will draw all the histograms, output them individually to a pdf file, and save them all to a .root file.
