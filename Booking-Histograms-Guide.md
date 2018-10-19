@@ -2,5 +2,49 @@
 
 If a histogram that isn't based on an existing leaf needs to be filled, invariant mass for example, then a custom histogram will need to be made. This guide will detail the process for creating a custom histogram.
 
+## 1. [Histo_Book_Definitions_Custom.h](#histo-book-definitions)
+
+These additions should be made to the [Histo_Book_Definitions_Custom.h](https://github.com/lgaidoni/MPhys/wiki/Histo_Book_Definitions_Custom.h) file. 
+
+You will need to create the variable to be plotted in your custom histogram in this file.
+You will then need to create the virtual function declarations, and declare the histogram itself (and their PRE versions) using the following style:
+
+```C++
+/////-------------------------VARIABLE-------------------------/////
+/// -- Variable to be plotted in histogram
+double variable;
+
+/// -- Virtual book function to book the histogram
+virtual void Book_variable(int bins, double min, double max);
+/// -- Declaration of Histogram
+TH1F	*h_variable
+
+/// -- Virtual book function to book the histogram (PRE version)
+virtual void Book_variable_PRE(int bins, double min, double max);
+/// -- Declaration of Histogram (PRE version)
+TH1F	*h_variable_PRE
+```
+
+## 2. [Histo_Book_Functions_Custom.h](#histo-book-functions)
+
+These additions should be made to the [Histo_Book_Functions_Custom.h](https://github.com/lgaidoni/MPhys/wiki/Histo_Book_Functions_Custom.h) file. 
+
+You will need to create the actual functions in this file using the following style:
+```C++
+/////---------------------------VARIABLE------------------------/////
+
+//Function for booking Variable
+void MC_Analysis::Book_Variable(int bins, double min, double max) {
+	h_Variable = new TH1F("h_Variable", "", bins, min, max);
+}
+
+//Function for booking Variable_PRE
+void MC_Analysis::Book_Variable_PRE(int bins, double min, double max) {
+	h_Variable_PRE = new TH1F("h_Variable_PRE", "", bins, min, max);
+}
+```
+## 3. [[Analysis Type]_Analysis.h](#analysis-type)
+
+These additions should be made to the [[Analysis Type]_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h) file. 
 
 
