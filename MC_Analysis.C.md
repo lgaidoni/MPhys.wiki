@@ -4,7 +4,7 @@ ntuples are selected by running one of the AnalysisStart.C macros (For example, 
 
 When this macro is being processed, if will first of all include the [MC_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/MC_Analysis.h) header, where the MC_Analysis class is defined. Then it includes the headers belonging to the various analysis types (For example, [Zee2Jets_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/Zee2Jets_Analysis.h))
 
-### [Heading in markdown](#anchor-thing)
+### [Loop Function](#loop-function)
 
 When the loop function is called, it will first check the data it intends to use exists. If it does not, it will not run. Then it loops over the total number of entries.
 
