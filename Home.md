@@ -1,10 +1,10 @@
 This is the wiki homepage for our MPhys Source Code
 
 To run the code, first the following directories must be created:
-* ../Output-Files
-* ../Output-Files/Zee2Jets
-* ../Output-Files/Zmumu2Jets
-* ../Root-Files
+* ~/Output-Files
+* ~/Output-Files/Zee2Jets
+* ~/Output-Files/Zmumu2Jets
+* ~/Root-Files
 
 Then run the [Analysis Type]_AnalysisStart.C file, where Analysis Type is the analysis type. The functionality of the code itself can be seen in [AnalysisType_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h).
 
