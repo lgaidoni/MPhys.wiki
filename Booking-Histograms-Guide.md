@@ -2,47 +2,21 @@
 
 If a histogram that isn't based on an existing leaf needs to be filled, invariant mass for example, then a custom histogram will need to be made. This guide will detail the process for creating a custom histogram.
 
-## 1. [Histo_Book_Definitions_Custom.h](#histo-book-definitions)
+## 1. [Custom_Histogram_Names.txt](https://github.com/lgaidoni/MPhys/blob/master/Code/Custom_Histogram_Names.txt)
 
-These additions should be made to the [Histo_Book_Definitions_Custom.h](https://github.com/lgaidoni/MPhys/wiki/Histo_Book_Definitions_Custom.h) file. 
+Place the section header with `##`; then enter the name, followed by a colon (NO SPACES!), followed by the comment. 
 
-You will need to create the variable to be plotted in your custom histogram in this file.
-You will then need to create the virtual function declarations, and declare the histogram itself (and their PRE versions) using the following style:
+For example:
 
-```C++
-/////-------------------------VARIABLE-------------------------/////
-/// -- Variable to be plotted in histogram
-double variable;
-
-/// -- Virtual book function to book the histogram
-virtual void Book_variable(int bins, double min, double max);
-/// -- Declaration of Histogram
-TH1F	*h_variable
-
-/// -- Virtual book function to book the histogram (PRE version)
-virtual void Book_variable_PRE(int bins, double min, double max);
-/// -- Declaration of Histogram (PRE version)
-TH1F	*h_variable_PRE
+```
+##SECTION HEADER
+Variable:This is a comment describing the variable
 ```
 
-## 2. [Histo_Book_Functions_Custom.h](#histo-book-functions)
+## 2. [Histogram_Book_Generation.py](https://github.com/lgaidoni/MPhys/wiki/Histogram_Book_Generation.py)
 
-These additions should be made to the [Histo_Book_Functions_Custom.h](https://github.com/lgaidoni/MPhys/wiki/Histo_Book_Functions_Custom.h) file. 
+Then run this script to generate the variable and booking functions.
 
-You will need to create the actual functions in this file using the following style:
-```C++
-/////---------------------------VARIABLE------------------------/////
-
-//Function for booking Variable
-void MC_Analysis::Book_Variable(int bins, double min, double max) {
-	h_variable = new TH1F("h_variable", "", bins, min, max);
-}
-
-//Function for booking Variable_PRE
-void MC_Analysis::Book_Variable_PRE(int bins, double min, double max) {
-	h_variable_PRE = new TH1F("h_variable_PRE", "", bins, min, max);
-}
-```
 ## 3. [[Analysis Type]_Analysis.h](#analysis-type)
 
 These additions should be made to the [AnalysisType_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h) file. 
