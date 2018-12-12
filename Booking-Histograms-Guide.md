@@ -33,9 +33,9 @@ variable = variableCalculator(input1, input2);
 ```C++
 h_variable_PRE->Fill(variable);
 ```
-4. (**OPTIONAL**) Use it to perform selection cuts in the [`_Cut()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
+4. (**OPTIONAL**) Use it to perform selection cuts in the [`CutAndFill()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
 
-5. Fill the final version of the histogram in the [`FillAllData_PostCut()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
+5. Fill the final version of the histogram in the [`CutAndFill()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
 ```C++
 h_variable->Fill(variable);
 ```
