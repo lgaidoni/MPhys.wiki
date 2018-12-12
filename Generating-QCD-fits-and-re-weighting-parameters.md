@@ -1,7 +1,7 @@
 # Guide to Generating QCD fits and re-weighting parameters
 
 1. Open the program by calling `root MC_Analysis.C` from the `~/MPhys/Code` directory.
-2. Call [`Draw_Weighted_Histo_And_Ratio`](https://github.com/lgaidoni/MPhys/wiki/Fitting_Functions.h#Draw_Weighted_Histo_And_Ratio), initially setting m anc c to be one, and setting weight as false.
+2. Call [`Draw_Weighted_Histo_And_Ratio`](https://github.com/lgaidoni/MPhys/wiki/Fitting_Functions.h#Draw_Weighted_Histo_And_Ratio), initially setting m and c to be one, and setting weight as false.
 
 For Example:
 
