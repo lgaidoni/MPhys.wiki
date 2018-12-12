@@ -17,29 +17,29 @@ Variable:This is a comment describing the variable
 
 Then run this script to generate the variable and booking functions.
 
-## 3. [[Analysis Type]_Analysis.h](#analysis-type)
+## 3. [Analysis.h](#analysis-type)
 
-These additions should be made to the [AnalysisType_Analysis.h](https://github.com/lgaidoni/MPhys/wiki/%5BAnalysis-Type%5D_Analysis.h) file. 
+These additions should be made to the [Analysis.h](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) file. 
 
-1. Add its book function to the [`_BookHistos()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#book-histos) function
+1. Add its book function to the [`BookHistos()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
 ```C++
 Book_variable(bins, min, max);
 ```
-2. Add the variable plotted in the histogram to the [`_GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#generate-variables) function and fill it as appropriate
+2. Add the variable plotted in the histogram to the [`GenerateVariables()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function and fill it as appropriate
 ```C++
 variable = variableCalculator(input1, input2);
 ```
-3. Fill the PRE version of the histogram in the [`_FillAllData_PreCut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#pre-cut-fill) function
+3. Fill the PRE version of the histogram in the [`FillAllData_PreCut()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
 ```C++
 h_variable_PRE->Fill(variable);
 ```
-4. (**OPTIONAL**) Use it to perform selection cuts in the [`_Cut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#cut) function
+4. (**OPTIONAL**) Use it to perform selection cuts in the [`_Cut()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
 
-5. Fill the final version of the histogram in the [`_FillAllData_PostCut()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#post-cut-fill) function
+5. Fill the final version of the histogram in the [`FillAllData_PostCut()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function
 ```C++
 h_variable->Fill(variable);
 ```
-6. Draw the histogram by adding either the `_DrawHistogram()` or `_DrawHistogram_OldCanvas()` functions to the [`_DrawHistos()`](https://github.com/lgaidoni/MPhys/wiki/AnalysisType_Analysis.h#draw-histos) function, and passing it the histogram where appropriate
+6. Draw the histogram by adding either the `DrawHistogram()`, `DrawHistogram_Quiet()`, or `DrawHistogram_PRE_SEARCH_CONTROL_EXCEPT()` functions to the [`DrawHistos()`](https://github.com/lgaidoni/MPhys/wiki/Analysis.h) function, and passing it the histogram where appropriate
 ```C++
 DrawHistogram(h_variable, "h_variable", "h_variable", "", 600, 400, false, "h_variable.pdf", AnalysisType);
 DrawHistogram(h_variable_PRE, "h_variable_PRE", "h_variable_PRE", "", 600, 400, false, "h_variable_PRE.pdf", AnalysisType);
