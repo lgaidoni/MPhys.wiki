@@ -113,8 +113,15 @@ This function does not return anything, but does draw latex text on the active c
 ### Returns
 ## [`void Process_Stacker(string AnalysisType, string DataType, string DataTypeHistogram)`](#Process_Stacker)
 ### Inputs
+`string AnalysisType` This is the Analysis Type (Electron, Muon, Tau, Etc).
+
+`string DataType` This is the Data Type (ljet_0_ljet_1_mass, lep_0_p4_Pt, Etc).
+
+`string DataTypeHistogram` This is the File Name for the histogram to be saved to.
 ### Functionality
+This function will stack all processes on top of one another for a given Analysis Type, and a given Data Type, then draw out the histogram to the file specified (DataTypeHistogram) in the directory `../../Output-Files/Final_Graphs/`.
 ### Returns
+This function does not return anything, but does write out a histogram to a file.
 ## [`DrawStackedProcesses`]
 ### Inputs
 ### Functionality
